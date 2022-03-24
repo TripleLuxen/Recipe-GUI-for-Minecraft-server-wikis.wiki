@@ -1,12 +1,12 @@
 ## Step 1: Import Tooltip Javascript
 
-if you are using the GUI for a fandom wiki, then you would only have to do a simple step. 
-Go to the wiki page called **MediaWiki:ImportJS** and put in the following code:
+if you are using the GUI for a fandom wiki, then you would only have to do a simple step.  
+Go to the wiki page called **MediaWiki:ImportJS** and put in the following code:  
 `dev:Tooltips.js`
 
-if you are using the GUI for your own MediaWiki wiki, you would have to manually grab the code from the Fandom Developers page for the tooltips.js, and create the .js and .css file to import the tooltips code
-**JS:** [https://dev.fandom.com/wiki/MediaWiki:Tooltips.js](https://dev.fandom.com/wiki/MediaWiki:Tooltips.js)
-**CSS:** [https://dev.fandom.com/wiki/MediaWiki:Tooltips.css](https://dev.fandom.com/wiki/MediaWiki:Tooltips.css)
+If you are using the GUI for your own MediaWiki wiki, you would have to manually grab the code from the Fandom Developers page for the tooltips.js, and create the .js and .css file to import the tooltips code  
+**JS:** [https://dev.fandom.com/wiki/MediaWiki:Tooltips.js](https://dev.fandom.com/wiki/MediaWiki:Tooltips.js)  
+**CSS:** [https://dev.fandom.com/wiki/MediaWiki:Tooltips.css](https://dev.fandom.com/wiki/MediaWiki:Tooltips.css)  
 
 ## Step 2: Import CSS
 
