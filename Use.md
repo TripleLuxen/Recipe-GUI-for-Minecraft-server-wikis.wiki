@@ -4,8 +4,8 @@ The Crafting table GUI displays the crafting table menu with a changeable displa
 This give people on your wiki a more advanced and detailed display of your servers custom recipes. 
 The Crafting Table GUI uses the templates ItemSprite and MCTooltip.
 
-### Basic use
-If you were to use the Template in your wiki page the structure would look something like this
+### Basic use  
+If you were to use the Template in your wiki page the structure would look something like this:  
 `{{CraftingTable`  
 `|A1=  |B1=  |C1=`  
 `|A2=  |B2=  |C2=`  
