@@ -23,14 +23,14 @@ Upload the images from the [Images](https://github.com/TripleLuxen/Recipe-GUI-fo
 ## Step 5: Create Lua Modules
 
 You must create a Module for **every Lua file** in this repository on your wiki and call it "Module:" and the name of the file without the ".lua".
-For example [CraftingTable.lua](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/blob/main/Crafting.lua) would be put into a module called Module:Crafting
+For example [Crafting.lua](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/blob/main/Crafting.lua) would be put into a module called Module:Crafting
 
 _Note: Any typos and differences in letter cases (Uppercase and lowercase) in the names will make the GUI not work._
 
 ## Step 6: Create Templates
 
 You must create a Template for **every file in the  [Templates](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/tree/main/Templates)** Folder on your wiki and call it "Template:" and the name of the file.
-For Example: [CraftingTable](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/blob/main/Templates/Crafting_Table) would be put into a Template Page called Template:Crafting Table
+For Example: [Crafting Table](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/blob/main/Templates/Crafting-Table) would be put into a Template Page called Template:Crafting Table
   
   
 Now you're all set! read the [User Manual](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/wiki/User-Manual) for information on using the GUI.
