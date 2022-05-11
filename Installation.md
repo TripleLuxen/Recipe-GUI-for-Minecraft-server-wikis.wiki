@@ -30,7 +30,7 @@ _Note: Any typos and differences in letter cases (Uppercase and lowercase) in th
 ## Step 6: Create Templates
 
 You must create a Template for **every file in the  [Templates](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/tree/main/Templates)** Folder on your wiki and call it "Template:" and the name of the file.
-For Example: [CraftingTable](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/blob/main/Templates/Crafting Table) would be put into a Template Page called Template:Crafting Table
+For Example: [CraftingTable](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/blob/main/Templates/Crafting_Table) would be put into a Template Page called Template:Crafting Table
   
   
 Now you're all set! read the [User Manual](https://github.com/TripleLuxen/Recipe-GUI-for-Minecraft-server-wikis/wiki/User-Manual) for information on using the GUI.
