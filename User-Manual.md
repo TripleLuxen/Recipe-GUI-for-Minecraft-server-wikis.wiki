@@ -65,7 +65,7 @@ In this example we have a recipe that uses Rotten Flesh, and a Glass Bottle to m
 `}}`  
 It should result in this:  
 ![dasfdrgfthygj](https://user-images.githubusercontent.com/35500599/167972478-2f08375b-9c5b-49f5-9c83-58a8a1992c40.PNG)  
-If we have a recipe that has empty grids, just remember to keep the parameter names ("|A1=, |A2=") to prevent the GUI from crashing _this will be fixed momentarily. In fact, i will fix it as soon as I'm done with this_  
+If we have a recipe that has empty grids, We only need to have the parameters that the items will be in.
 For Example:  
 `{{Crafting Table`  
 `|A1= |B1= |C1=Stick`  
