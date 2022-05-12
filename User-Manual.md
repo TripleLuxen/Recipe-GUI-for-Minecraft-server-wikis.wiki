@@ -52,7 +52,7 @@ Here is an example of using items in the crafting table GUI:
 `|OA=`  
 `}}`  
 It should result in this:  
-![coalmakeblockofcoal](https://user-images.githubusercontent.com/35500599/167972045-f8381874-9c8c-4c42-9c06-2dd4834d5dbc.PNG)
+![coalmakeblockofcoal](https://user-images.githubusercontent.com/35500599/167972045-f8381874-9c8c-4c42-9c06-2dd4834d5dbc.PNG)  
 This is the basic vanilla recipe for crafting Block of Coal, but what if you had a custom recipe? For your GUI, just type the name of the items in the parameters and a number in "OA" for the amount of the item that you get when crafting.
 In this example we have a recipe that uses rotten flash, and a glass bottle to make 2 experience bottles:  
 `{{CraftingTable`  
