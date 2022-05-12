@@ -68,9 +68,9 @@ It should result in this:
 If we have a recipe that has empty grids, We only need to have the parameters that the items will be in.
 For Example:  
 `{{Crafting Table`  
-`|A1= |B1= |C1=Stick`  
-`|A2= |B2=Stick |C2=String`  
-`|A3=Stick |B3= |C3=String`  
+`|C1=Stick`  
+`|B2=Stick |C2=String`  
+`|A3=Stick |C3=String`  
 `|Output=Fishing Rod`  
 `|OA=`  
 `}}`  
