@@ -14,9 +14,9 @@ If you were to use the Template in your wiki page the structure would look somet
 `|OA=`  
 `}}`  
 The Letter and Numbers ("A1" for example) correspond to the positions of the 3x3 grid on the Crafting Table.
-The "Output" corresponds to the result of the crafting table (On the right of the 3x3 grid)
+The "Output" corresponds to the result of the crafting table (On the right of the 3x3 grid)  
 
-![Crafting_GUIstuff](https://user-images.githubusercontent.com/35500599/159847052-61b4541e-903e-4ae7-9409-41a549b0d827.png)
+![Crafting_GUIhelper](https://user-images.githubusercontent.com/35500599/168133853-e8583128-fbf3-4f44-aeb0-b7a9797da324.png)  
 
 "OA" Represents the number that goes within the bottom right of the "Output" grid. It represents how much of the Output you get from crafting.
 
