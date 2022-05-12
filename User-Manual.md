@@ -20,34 +20,35 @@ The "Output" corresponds to the result of the crafting table (On the right of th
 
 "OA" Represents the number that goes within the bottom right of the "Output" grid. It represents how much of the Output you get from crafting.
 
-If the recipe you are using the GUI for is a shapeless recipe, you can describe that by adding "|Shape=Shapeless" (Example 1) or adding "|Shapeless" (Example 2) right next to the Template name:
+If the recipe you are using the GUI for is a shapeless recipe, you can describe that by adding "|Shape=Shapeless" (Example 1) or adding "|Shapeless" (Example 2) right next to the Template name:  
 
-Example 1:           Example 2:
-`{{CraftingTable`   `{{CraftingTable|Shapeless`  
-`|A1=  |B1=  |C1=`  `|A1=  |B1=  |C1=`  
-`|A2=  |B2=  |C2=`  `|A2=  |B2=  |C2=`     
-`|A3=  |B3=  |C3=`  `|A3=  |B3=  |C3=`
-`|Output=`          `|Output=`  
-`|OA=`              `|OA=`
-`|Shape=Shapeless`  `}}`
+Example 1:             Example 2:
+`{{CraftingTable`     `{{CraftingTable|Shapeless`  
+`|A1=  |B1=  |C1=`    `|A1=  |B1=  |C1=`  
+`|A2=  |B2=  |C2=`    `|A2=  |B2=  |C2=`     
+`|A3=  |B3=  |C3=`    `|A3=  |B3=  |C3=`
+`|Output=`            `|Output=`  
+`|OA=`                `|OA=`
+`|Shape=Shapeless`    `}}`
 `}}`  
 
 To add Minecraft items into the Crafting Table GUI, add the name of your Minecraft item to the parameter that you want your item to show up. 
-**ALL MINECRAFT ITEM NAMES MUST BE SPELLED AND CAPITALIZED CORRECTLY TO MATCH WITH THE GAME** 
+**ALL MINECRAFT ITEM NAMES MUST BE SPELLED AND CAPITALIZED CORRECTLY TO MATCH WITH THE GAME**   
 
-Here is an example of using items in the crafting table GUI:
+Here is an example of using items in the crafting table GUI:  
 `{{CraftingTable`  
 `|A1=Coal  |B1=Coal  |C1=Coal`  
 `|A2=Coal  |B2=Coal  |C2=Coal`  
-`|A3=Coal  |B3=Coal  |C3=coal`  
+`|A3=Coal  |B3=Coal  |C3=Coal`  
 `|Output=Block of Coal`  
 `|OA=`  
-`}}` 
+`}}`   
 This is the basic vanilla recipe for crafting Block of Coal, but what if you had a custom recipe? For your GUI, just type the name of the items in the parameters and a number in "OA" for the amount of the item that you get when crafting.
-In this example we have a recipe that uses rotten flash, and a glass bottle to make 2 experience bottles:
+In this example we have a recipe that uses rotten flash, and a glass bottle to make 2 experience bottles:  
+`{{CraftingTable`  
 `|A1=Rotten Flesh |B1=Rotten Flesh |C1=Rotten Flesh`  
 `|A2=Rotten Flesh |B2=Glass Bottle |C2=Rotten Flesh`  
 `|A3=Rotten Flesh |B3=Rotten Flesh |C3=Rotten Flesh`  
 `|Output=Bottle o' Enchanting`  
 `|OA=2`  
-`}}`
+`}}`  
